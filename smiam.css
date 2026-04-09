@@ -804,3 +804,7 @@ footer {
   .team-grid { grid-template-columns: 1fr; }
   .events-header { flex-direction: column; align-items: flex-start; }
 }
+
+.admin-toggle {
+  display: none;
+}
