@@ -808,3 +808,123 @@ footer {
 .admin-toggle {
   display: none;
 }
+/* ── NOS MOMENTS ── */
+.moments {
+  padding: 120px 60px;
+  background: var(--cream);
+}
+
+.moments-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.moments-inner h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(36px, 4vw, 54px);
+  font-weight: 400;
+  margin-bottom: 60px;
+  line-height: 1.1;
+}
+
+.moments-inner h2 em {
+  font-style: italic;
+  color: var(--terracotta);
+}
+
+.moments-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+}
+
+.moment-card {
+  background: var(--warm-white);
+  overflow: hidden;
+}
+
+.moment-photos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2px;
+  height: 280px;
+}
+
+.moment-photos img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.moment-photos:has(img:only-child) img {
+  grid-column: 1 / -1;
+}
+
+.moment-info {
+  padding: 24px 28px;
+  border-top: 3px solid var(--terracotta);
+}
+
+.moment-date {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--terracotta);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.moment-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+
+.moment-type {
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--warm-grey);
+}
+
+@media (max-width: 900px) {
+  .moments { padding: 80px 24px; }
+  .moments-grid { grid-template-columns: 1fr; }
+  .moment-photos { height: 240px; }
+}
+.moment-photo-placeholder {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--sand);
+  height: 100%;
+  gap: 10px;
+  color: var(--warm-grey);
+}
+
+.moment-photo-placeholder span {
+  font-size: 32px;
+}
+
+.moment-photo-placeholder p {
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/*- Membre de l'equipe -*/
+
+/* ── TEAM PHOTO ── */
+.team-photo {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  object-position: top;
+  margin-bottom: 20px;
+}
